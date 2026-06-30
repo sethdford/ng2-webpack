@@ -38,14 +38,14 @@
     "jasmine-core": "^2.3.4",
     "jasmine-spec-reporter": "^2.4.0",
     "json-loader": "^0.5.3",
-    "karma": "0.13.15",
+    "karma": "6.3.16",
     "karma-chrome-launcher": "^0.2.1",
     "karma-coverage": "^0.5.2",
     "karma-jasmine": "^0.3.6",
     "karma-phantomjs2-launcher": "^0.4.0",
     "karma-sourcemap-loader": "^0.3.6",
     "karma-webpack": "1.7.0",
-    "node-sass": "^3.4.2",
+    "node-sass": "^9.0.0",
     "null-loader": "git+https://github.com/webpack/null-loader.git",
     "postcss-loader": "^0.8.0",
     "protractor": "^3.0.0",
@@ -61,6 +61,6 @@
     "typescript": "^1.7.3",
     "url-loader": "^0.5.6",
     "webpack": "^1.12.9",
-    "webpack-dev-server": "^1.12.1"
+    "webpack-dev-server": "^5.2.5"
   }
 }
